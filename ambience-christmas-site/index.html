@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fbf7ee" />
+  <meta name="description" content="The Ambience Courtyard Christmas Bible and Carol Songbook." />
+  <title>Ambience Courtyard | Christmas 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="sponsor-rail sponsor-rail-left" aria-label="Event sponsors">
+      <img src="assets/partybox.webp" alt="Partybox Rentals Hyderabad" />
+      <img src="assets/bliv.webp" alt="BLiv Design Studio" />
+    </div>
+    <a class="brand" href="#home" aria-label="Ambience Courtyard home">
+      <img src="assets/ambience-courtyard.webp" alt="Ambience Courtyard" />
+    </a>
+    <div class="sponsor-rail sponsor-rail-right" aria-label="Event sponsors">
+      <img src="assets/kun-hyundai.webp" alt="KUN Hyundai" />
+      <img src="assets/avan.webp" alt="AVAN Seating" />
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-label="Christmas nativity scene">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="star">✦</span> AMBIENCE COURTYARD</span>
+        <h1>A season of <em>hope</em>,<br>peace and joy.</h1>
+        <p>A place to read the Word and sing the songs of Christmas.</p>
+        <div class="hero-links">
+          <a class="button button-gold" href="#bible">Read the Bible</a>
+          <a class="button button-light" href="#carols">Explore carols</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="assets/nativity-scene.png" alt="Mary and Joseph beside the newborn Jesus in the nativity scene" />
+        <span class="image-caption">The light shines in the darkness</span>
+      </div>
+      <span class="decor decor-one">✧</span><span class="decor decor-two">✦</span>
+    </section>
+
+    <section class="welcome-strip">
+      <span class="rule"></span><span>READ · REFLECT · SING</span><span class="rule"></span>
+    </section>
+
+    <section class="content-section" id="bible">
+      <div class="section-heading">
+        <span class="eyebrow">THE HOLY BIBLE</span>
+        <h2>Read the <em>Word</em></h2>
+        <p>Explore all 66 books of the King James Version.</p>
+      </div>
+      <div class="reader-card">
+        <div class="reader-controls">
+          <label>Book<select id="bookSelect" aria-label="Choose a Bible book"></select></label>
+          <label>Chapter<select id="chapterSelect" aria-label="Choose a chapter"></select></label>
+          <button id="loadChapter" class="button button-green">Open chapter</button>
+        </div>
+        <div id="bibleOutput" class="bible-output" aria-live="polite">
+          <div class="empty-state"><span class="small-star">✧</span><h3>Begin reading</h3><p>Select a book and chapter to display the scripture here.</p></div>
+        </div>
+        <div class="reader-footer">KING JAMES VERSION · KJV</div>
+      </div>
+    </section>
+
+    <section class="carols-section" id="carols">
+      <div class="section-heading">
+        <span class="eyebrow">CHRISTMAS SONGBOOK</span>
+        <h2>Sing the <em>carols</em></h2>
+        <p>Choose a song to read its lyrics.</p>
+      </div>
+      <div class="carol-layout">
+        <div class="carol-list" id="carolList"><div class="empty-state"><span class="small-star">✧</span><h3>Your carols will appear here</h3><p>Songs can be added to the carol library as they are finalised.</p></div></div>
+        <article class="lyrics-card" id="lyricsPanel"><span class="eyebrow">LYRICS</span><h3>Select a carol</h3><p>The song lyrics will appear in this space.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer><img src="assets/ambience-courtyard.webp" alt="Ambience Courtyard" /><span>Made for the Ambience Courtyard community</span><span class="footer-star">✦</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
