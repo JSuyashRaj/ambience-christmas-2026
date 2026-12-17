@@ -76,5 +76,3 @@ async function loadCarols() {
 
 loadCarols();
 
-// Automatically check for new songs every 60 seconds.
-setInterval(loadCarols, 60000);
